@@ -23,7 +23,7 @@ const Hero = () => {
     </h1>
 
     <p className="text-secondary max-w-lg mx-auto text-lg mb-8">
-      A CSE student and passionate Full Stack Developer with a strong interest in MERN, Java, and building real-world applications. I work with React.js, Node.js, Express.js, MongoDB, and JavaScript to create fast, intuitive frontends and reliable backend systems. I enjoy exploring system design, OS concepts, and optimizing applications for performance and clean architecture.
+     I’m a CSE student and Full Stack Developer who loves turning ideas into real-world applications. I work primarily with the MERN stack and Java, building fast, responsive interfaces and reliable backend systems. Beyond coding, I’m deeply interested in system design, operating systems, and writing clean, optimized code. I enjoy solving problems, improving performance, and continuously learning how to build better software.
     </p>
 
     <div className="flex justify-center space-x-6">
