@@ -10,8 +10,7 @@ const Contact = () => {
       </h2>
 
       <p className="text-gray-300 max-w-xl mx-auto mb-10">
-        I'm open to internships, freelance projects, or collaboration opportunities.  
-        Feel free to reach out!
+      I’m open to full-time roles, internships, freelance projects, and collaboration opportunities. Feel free to reach out—I’d love to connect.
       </p>
 
       {/* Contact Icons */}
